@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FluxHub — Unlimit Your Entertainment</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-flux">Flux</span><span class="logo-hub">Hub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#">Browse</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">TV Shows</a></li>
+        <li><a href="#">Originals</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-icon" aria-label="Search">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+        </button>
+        <a href="#" class="btn-ghost">Sign In</a>
+        <a href="#" class="btn-primary">Start Free Trial</a>
+      </div>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        New Originals Every Week
+      </div>
+      <h1 class="hero-title">
+        Unlimit Your<br />
+        <span class="gradient-text">Entertainment.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Stream the newest blockbusters, exclusive series, and global hits — all in one place. No ads, no limits.
+      </p>
+      <div class="hero-cta">
+        <a href="#" class="btn-primary btn-large">
+          Start Streaming Now
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#" class="btn-outline btn-large">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+          Watch Trailer
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10K+</span>
+          <span class="stat-label">Titles</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4K</span>
+          <span class="stat-label">Ultra HD</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Countries</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5M+</span>
+          <span class="stat-label">Subscribers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card hero-card--main">
+        <div class="card-glow"></div>
+        <div class="card-poster" style="background: linear-gradient(135deg,#1a0533 0%,#0d1b4b 50%,#001a3a 100%)">
+          <div class="poster-overlay"></div>
+          <span class="poster-title">Eclipse Rising</span>
+          <span class="poster-year">2026</span>
+        </div>
+        <div class="card-info">
+          <span class="rating-badge">⭐ 4.9</span>
+          <span class="genre-tag">Sci-Fi</span>
+        </div>
+      </div>
+      <div class="hero-card hero-card--sm hero-card--top">
+        <div class="card-poster small" style="background: linear-gradient(135deg,#1a1a0d 0%,#2d1b00 100%)">
+          <span class="poster-title sm">Nightfall</span>
+        </div>
+      </div>
+      <div class="hero-card hero-card--sm hero-card--bot">
+        <div class="card-poster small" style="background: linear-gradient(135deg,#001a1a 0%,#003333 100%)">
+          <span class="poster-title sm">Void Walker</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Browse by Genre</h2>
+        <a href="#" class="see-all">See All →</a>
+      </div>
+      <div class="categories-scroll">
+        <button class="cat-pill active">🔥 Trending Now</button>
+        <button class="cat-pill">⚡ Action</button>
+        <button class="cat-pill">🚀 Sci-Fi & Fantasy</button>
+        <button class="cat-pill">🎬 Originals</button>
+        <button class="cat-pill">🎭 Drama</button>
+        <button class="cat-pill">😂 Comedy</button>
+        <button class="cat-pill">👻 Horror</button>
+        <button class="cat-pill">🎵 Documentaries</button>
+        <button class="cat-pill">🌍 International</button>
+        <button class="cat-pill">👶 Kids</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED CONTENT ===== -->
+  <section class="content-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">🔥 Trending Now</h2>
+        <a href="#" class="see-all">View All →</a>
+      </div>
+      <div class="cards-grid">
+        <!-- Card 1 -->
+        <div class="content-card">
+          <div class="card-thumb" style="background: linear-gradient(160deg,#0d0021 0%,#1a004d 40%,#3d0066 100%)">
+            <div class="thumb-overlay">
+              <button class="play-btn" aria-label="Play">
+                <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <span class="content-label">Cosmic Frontier</span>
+          </div>
+          <div class="card-meta">
+            <span class="meta-title">Cosmic Frontier</span>
+            <div class="meta-row">
+              <span class="meta-year">2026</span>
+              <span class="meta-rating">⭐ 4.9</span>
+              <span class="meta-genre">Sci-Fi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="content-card">
+          <div class="card-thumb" style="background: linear-gradient(160deg,#001a00 0%,#004d1a 40%,#006633 100%)">
+            <div class="thumb-overlay">
+              <button class="play-btn" aria-label="Play">
+                <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <span class="content-label">The Chronicles</span>
+          </div>
+          <div class="card-meta">
+            <span class="meta-title">The Chronicles</span>
+            <div class="meta-row">
+              <span class="meta-year">2025</span>
+              <span class="meta-rating">⭐ 4.7</span>
+              <span class="meta-genre">Drama</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="content-card">
+          <div class="card-thumb" style="background: linear-gradient(160deg,#1a0000 0%,#4d0000 40%,#660033 100%)">
+            <div class="thumb-overlay">
+              <button class="play-btn" aria-label="Play">
+                <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <span class="content-label">Ghost City</span>
+          </div>
+          <div class="card-meta">
+            <span class="meta-title">Ghost City</span>
+            <div class="meta-row">
+              <span class="meta-year">2026</span>
+              <span class="meta-rating">⭐ 4.8</span>
+              <span class="meta-genre">Horror</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="content-card">
+          <div class="card-thumb" style="background: linear-gradient(160deg,#001a33 0%,#003366 40%,#004d99 100%)">
+            <div class="thumb-overlay">
+              <button class="play-btn" aria-label="Play">
+                <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <span class="content-label">Nightfall</span>
+          </div>
+          <div class="card-meta">
+            <span class="meta-title">Nightfall</span>
+            <div class="meta-row">
+              <span class="meta-year">2025</span>
+              <span class="meta-rating">⭐ 4.6</span>
+              <span class="meta-genre">Thriller</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="content-card">
+          <div class="card-thumb" style="background: linear-gradient(160deg,#1a1000 0%,#4d3300 40%,#663d00 100%)">
+            <div class="thumb-overlay">
+              <button class="play-btn" aria-label="Play">
+                <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <span class="content-label">Void Walker</span>
+          </div>
+          <div class="card-meta">
+            <span class="meta-title">Void Walker</span>
+            <div class="meta-row">
+              <span class="meta-year">2026</span>
+              <span class="meta-rating">⭐ 4.9</span>
+              <span class="meta-genre">Action</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="content-card">
+          <div class="card-thumb" style="background: linear-gradient(160deg,#0a0a1a 0%,#1a1a4d 40%,#2d2d66 100%)">
+            <div class="thumb-overlay">
+              <button class="play-btn" aria-label="Play">
+                <svg width="22" height="22" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <span class="content-label">The Mara</span>
+          </div>
+          <div class="card-meta">
+            <span class="meta-title">The Mara</span>
+            <div class="meta-row">
+              <span class="meta-year">2026</span>
+              <span class="meta-rating">⭐ 4.5</span>
+              <span class="meta-genre">Mystery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORIGINALS BANNER ===== -->
+  <section class="originals-banner">
+    <div class="originals-glow"></div>
+    <div class="container originals-inner">
+      <div class="originals-text">
+        <span class="orig-eyebrow">FluxHub Originals</span>
+        <h2 class="orig-title">Content Made For You,<br/>By The Best Creators.</h2>
+        <p class="orig-desc">Award-winning series and films produced exclusively for FluxHub members. Stream them nowhere else.</p>
+        <a href="#" class="btn-primary btn-large">Explore Originals →</a>
+      </div>
+      <div class="originals-showcase">
+        <div class="showcase-stack">
+          <div class="showcase-card sc-1" style="background:linear-gradient(135deg,#200040,#0d003a)">
+            <span>Eclipse Rising</span>
+          </div>
+          <div class="showcase-card sc-2" style="background:linear-gradient(135deg,#003a00,#001a20)">
+            <span>The Forest Code</span>
+          </div>
+          <div class="showcase-card sc-3" style="background:linear-gradient(135deg,#3a0000,#1a001a)">
+            <span>Crimson Pact</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Why FluxHub?</span>
+        <h2 class="section-title">Everything You Need to<br/><span class="gradient-text">Stream Without Limits</span></h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">4K Ultra HD</h3>
+          <p class="feature-desc">Crystal-clear picture quality with Dolby Vision and HDR10+ support on all supported devices.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10A15.3 15.3 0 0 1 12 22"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Stream Globally</h3>
+          <p class="feature-desc">Access your content from anywhere in the world — on the go, at home, or traveling abroad.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Multi-Language</h3>
+          <p class="feature-desc">Subtitles and audio tracks in 40+ languages. Watch content from every corner of the world.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">No Ads, Ever</h3>
+          <p class="feature-desc">Enjoy uninterrupted streaming. No ads, no pop-ups — just pure, immersive entertainment.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path d="M12 5v14M5 12l7 7 7-7"/><circle cx="12" cy="12" r="10"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Download & Watch</h3>
+          <p class="feature-desc">Save your favorite shows and movies offline. Watch them without internet, anytime.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">5 Profiles</h3>
+          <p class="feature-desc">Create up to 5 individual profiles per account. Personalized recommendations for everyone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Simple Pricing</span>
+        <h2 class="section-title">Pick Your Plan</h2>
+        <p class="section-sub">Cancel anytime. No hidden fees.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <span class="plan-name">Basic</span>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">6</span>
+            <span class="price-period">/mo</span>
+          </div>
+          <p class="plan-desc">Perfect for individuals just getting started.</p>
+          <ul class="plan-features">
+            <li>✓ 1080p HD streaming</li>
+            <li>✓ 1 screen at a time</li>
+            <li>✓ 1 profile</li>
+            <li>✓ 10K+ titles</li>
+            <li class="inactive">✗ Downloads</li>
+            <li class="inactive">✗ 4K content</li>
+          </ul>
+          <a href="#" class="btn-outline plan-btn">Get Started</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="popular-badge">Most Popular</div>
+          <span class="plan-name">Standard</span>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">14</span>
+            <span class="price-period">/mo</span>
+          </div>
+          <p class="plan-desc">Best for families and frequent streamers.</p>
+          <ul class="plan-features">
+            <li>✓ 4K Ultra HD streaming</li>
+            <li>✓ 4 screens at a time</li>
+            <li>✓ 5 profiles</li>
+            <li>✓ 10K+ titles</li>
+            <li>✓ Unlimited downloads</li>
+            <li>✓ All 4K Originals</li>
+          </ul>
+          <a href="#" class="btn-primary plan-btn">Start Free Trial</a>
+        </div>
+        <div class="pricing-card">
+          <span class="plan-name">Premium</span>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">22</span>
+            <span class="price-period">/mo</span>
+          </div>
+          <p class="plan-desc">For power users and enthusiasts who want it all.</p>
+          <ul class="plan-features">
+            <li>✓ 8K streaming (where available)</li>
+            <li>✓ 6 screens at a time</li>
+            <li>✓ 5 profiles + guest</li>
+            <li>✓ Entire catalog</li>
+            <li>✓ Unlimited downloads</li>
+            <li>✓ Early access releases</li>
+          </ul>
+          <a href="#" class="btn-outline plan-btn">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="cta-glow cta-glow--left"></div>
+    <div class="cta-glow cta-glow--right"></div>
+    <div class="container cta-inner">
+      <h2 class="cta-title">Ready to Start Watching?</h2>
+      <p class="cta-sub">Join 5 million+ subscribers. First 30 days are free — no credit card required.</p>
+      <div class="cta-form">
+        <input type="email" class="cta-input" placeholder="Enter your email address" />
+        <button class="btn-primary btn-large">Start Free Trial →</button>
+      </div>
+      <p class="cta-fine">By signing up, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo logo-sm">
+            <span class="logo-flux">Flux</span><span class="logo-hub">Hub</span>
+          </a>
+          <p class="footer-tagline">Stream without limits. Discover without boundaries.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter" class="social-btn">𝕏</a>
+            <a href="#" aria-label="Instagram" class="social-btn">IG</a>
+            <a href="#" aria-label="TikTok" class="social-btn">TK</a>
+            <a href="#" aria-label="YouTube" class="social-btn">YT</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Blog</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Devices</a>
+            <a href="#">Accessibility</a>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+            <a href="#">DMCA</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 FluxHub, Inc. All rights reserved.</p>
+        <div class="footer-lang">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10A15.3 15.3 0 0 1 12 22"/>
+          </svg>
+          English
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Category pill active toggle
+    document.querySelectorAll('.cat-pill').forEach(pill => {
+      pill.addEventListener('click', function () {
+        document.querySelectorAll('.cat-pill').forEach(p => p.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+
+    // Hamburger toggle (mobile)
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+  </script>
+</body>
+</html>
